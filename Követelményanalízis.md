@@ -6,6 +6,6 @@ Az admin amellett, hogy hozzáfér az adatbázishoz, szerkeszteni tudja a foglal
 
 A fentieken kívül a vendégek számára is elérhető a galéria, a szolgáltatásaink és a kapcsolat oldalak, amelyeken információkat olvashatnak a hotelről.
 
-## Adatbázis
+## Használati eset diagram
 
-![UML](./images/adatbazis.jpg)
+![UML](./images/usecase.jpg)
