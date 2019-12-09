@@ -8,4 +8,4 @@ A fentieken kívül a vendégek számára is elérhető a galéria, a szolgálta
 
 ## Adatbázis
 
-![UML](docs/images/adatbazis.jpg)
+![UML](./images/adatbazis.jpg)
