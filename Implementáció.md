@@ -39,3 +39,7 @@ A Foglalások oldalon az eddigi foglalásokat listázza ki az oldal, közülük 
 2. my-hotel-client mappába való belépés
 3. npm install parancs indítása
 4. npm start parancs indítása
+
+## Adatbázis
+
+![UML](./images/adatbazis.jpg)
